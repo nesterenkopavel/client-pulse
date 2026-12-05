@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Feedback Review</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f6f6f4; color: #111111;
+         font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 48px 24px 96px; }
+  h1 { font-size: 34px; letter-spacing: -0.02em; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 40px 0 14px; }
+  .muted { color: #6b6b6b; font-weight: 400; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 28px; }
+  .card { background: #fff; border: 1px solid #dddddd; border-radius: 10px; padding: 18px; }
+  .card .value { font-size: 32px; font-weight: 650; letter-spacing: -0.02em; }
+  .card .label { color: #6b6b6b; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .panel { background: #fff; border: 1px solid #dddddd; border-radius: 10px; padding: 18px; margin-top: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eeeeee; vertical-align: top; }
+  thead th { color: #6b6b6b; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tbody th { font-weight: 550; }
+  .interview { border-top: 1px solid #dddddd; padding: 14px 0; }
+  .interview h3 { font-size: 15px; margin: 0 0 4px; }
+  .interview p { margin: 0; }
+  svg { width: 100%; height: auto; }
+  @media (max-width: 760px) { .kpis { grid-template-columns: 1fr 1fr; } }
+  @media print { body { background: #fff; } .panel, .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Example Feedback Review</h1>
+  <p class="muted">Latest wave: 2026-H1. Generated from a normalized CSV export.</p>
+
+  <section class="kpis">
+    <div class="card"><div class="label">NPS</div><div class="value">-17</div><div class="muted">-37 vs previous wave</div></div>
+    <div class="card"><div class="label">Respondents</div><div class="value">6</div><div class="muted">latest wave</div></div>
+    <div class="card"><div class="label">Overall</div><div class="value">7.2</div><div class="muted">mean, 0-10</div></div>
+    <div class="card"><div class="label">At risk</div><div class="value">2</div><div class="muted">score at or below 6.0</div></div>
+  </section>
+
+  <h2>NPS trend</h2>
+  <div class="panel"><svg viewBox="0 0 860 250" role="img" aria-label="NPS trend"><line x1="48" y1="137.8" x2="840" y2="137.8" stroke="#111111" stroke-width="1"/><polygon points="48,137.8 48.0,137.8 444.0,115.0 840.0,157.1 840.0,137.8" fill="#4f46e5" opacity="0.08"/><polyline points="48.0,137.8 444.0,115.0 840.0,157.1" fill="none" stroke="#4f46e5" stroke-width="3"/><circle cx="48.0" cy="137.8" r="4" fill="#4f46e5"/><text x="48.0" y="234" font-size="12" text-anchor="middle" fill="#6b6b6b">2025-H1</text><text x="48.0" y="125.8" font-size="12" text-anchor="middle" fill="#111111">0</text><circle cx="444.0" cy="115.0" r="4" fill="#4f46e5"/><text x="444.0" y="234" font-size="12" text-anchor="middle" fill="#6b6b6b">2025-H2</text><text x="444.0" y="103.0" font-size="12" text-anchor="middle" fill="#111111">20</text><circle cx="840.0" cy="157.1" r="4" fill="#4f46e5"/><text x="840.0" y="234" font-size="12" text-anchor="middle" fill="#6b6b6b">2026-H1</text><text x="840.0" y="145.1" font-size="12" text-anchor="middle" fill="#111111">-17</text><text x="38" y="141.8" font-size="11" text-anchor="end" fill="#6b6b6b">0</text></svg></div>
+
+  <h2>Scales</h2>
+  <div class="panel"><table><thead><tr><th>Scale</th><th>2026-H1</th><th>Change</th></tr></thead>
+  <tbody><tr><th>Overall satisfaction</th><td>7.17</td><td>-0.83</td></tr><tr><th>Likelihood to recommend</th><td>7.00</td><td>-1.00</td></tr><tr><th>Account management</th><td>7.17</td><td>-0.23</td></tr><tr><th>Strategy</th><td>6.50</td><td>-0.70</td></tr><tr><th>Creative</th><td>7.67</td><td>-0.53</td></tr><tr><th>Design</th><td>7.50</td><td>-0.30</td></tr></tbody></table></div>
+
+  <h2>Theme screening</h2>
+  <div class="panel"><table><thead><tr><th>Theme</th><th>2025-H1</th><th>2025-H2</th><th>2026-H1</th><th>Total</th></tr></thead><tbody><tr><th>Communication and responsiveness</th><td>2</td><td>3</td><td>3</td><td>8</td></tr><tr><th>Timelines and delivery</th><td>-</td><td>-</td><td>1</td><td>1</td></tr><tr><th>Pricing and scope clarity</th><td>1</td><td>-</td><td>-</td><td>1</td></tr><tr><th>Creative quality and relevance</th><td>5</td><td>5</td><td>6</td><td>16</td></tr><tr><th>Craft and technical quality</th><td>2</td><td>2</td><td>-</td><td>4</td></tr><tr><th>Team continuity</th><td>-</td><td>1</td><td>1</td><td>2</td></tr><tr><th>Strategic depth</th><td>5</td><td>5</td><td>6</td><td>16</td></tr><tr><th>Documentation and process</th><td>3</td><td>1</td><td>1</td><td>5</td></tr></tbody></table></div>
+  <p class="muted">Screening only: counts show where to read, not how severe a theme is.</p>
+
+  <h2>Respondents at risk</h2>
+  <div class="panel"><table><thead><tr><th>Respondent</th><th>Segment</th><th>Overall</th><th>Comment</th></tr></thead><tbody><tr><td>R-202</td><td>Sample Health</td><td>6.0</td><td>The timeline slipped and that hurt the launch. Communication was fine but late. Strategy lacked depth in the second phase. Creative was good. Design was solid. Not sure. The schedule changed twice without a clear trade-o</td></tr><tr><td>R-206</td><td>Example Retail</td><td>5.0</td><td>The work is fine but the transition was costly. New team needed a long handover. Strategy lost context during the team change. Creative lost momentum. Design stayed consistent. Not sure. Documentation of earlier decision</td></tr></tbody></table></div>
+
+  <h2>Interview comments</h2>
+  <div class="panel"><article class="interview"><h3>R-001 <span class="muted">2025-H1 / Example Retail</span></h3><p>Strong start and a clear process. Account lead was proactive. Positioning work was useful. The campaign idea felt ownable. Production quality was high. Would recommend. The team was easy to work with.</p></article><article class="interview"><h3>R-002 <span class="muted">2025-H1 / Sample Health</span></h3><p>Solid delivery overall. Updates were reliable. Strategy needed more audience evidence. Creative was strong. Design system worked well. Likely to recommend. -</p></article><article class="interview"><h3>R-003 <span class="muted">2025-H1 / Demo Finance</span></h3><p>The outcome was acceptable but the process was uneven. Responses slowed in the final month. Strategy felt generic. Creative was good. Craft was fine. Not sure yet. Budget conversations were unclear.</p></article><article class="interview"><h3>R-004 <span class="muted">2025-H1 / Northwind Labs</span></h3><p>Very good partnership. Clear ownership. Research changed how we framed the problem. Creative was distinctive. Design was consistent. Would recommend. -</p></article><article class="interview"><h3>R-005 <span class="muted">2025-H1 / Example Retail</span></h3><p>Mixed result. Approvals took longer than expected. Strategy was reasonable. Creative needed several rounds. Design was solid. Maybe. Documentation could be clearer.</p></article><article class="interview"><h3>R-101 <span class="muted">2025-H2 / Example Retail</span></h3><p>Excellent second phase. Account team was responsive. Strategy connected research to decisions. Creative was strong. Craft was excellent. Would recommend. -</p></article><article class="interview"><h3>R-102 <span class="muted">2025-H2 / Sample Health</span></h3><p>Good progress. Updates were consistent. Strategy improved after the workshop. Creative was relevant. Design was clean. Would recommend. -</p></article><article class="interview"><h3>R-103 <span class="muted">2025-H2 / Demo Finance</span></h3><p>Better creative weaker operations. Handover between account leads was rough. Strategy was clearer this time. Creative was good. Design was consistent. Maybe.</p></article><article class="interview"><h3>R-104 <span class="muted">2025-H2 / Northwind Labs</span></h3><p>Outstanding. Proactive and clear. Strategy was sharp. Creative exceeded expectations. Craft was excellent. Would recommend. -</p></article><article class="interview"><h3>R-105 <span class="muted">2025-H2 / Example Media</span></h3><p>Good work overall. Communication was steady. Strategy was useful but broad. Creative was strong. Design was good. Likely. -</p></article><article class="interview"><h3>R-201 <span class="muted">2026-H1 / Example Retail</span></h3><p>Reliable delivery. Account lead stayed close. Strategy was focused. Creative was strong. Design was polished. Would recommend. -</p></article><article class="interview"><h3>R-202 <span class="muted">2026-H1 / Sample Health</span></h3><p>The timeline slipped and that hurt the launch. Communication was fine but late. Strategy lacked depth in the second phase. Creative was good. Design was solid. Not sure. The schedule changed twice without a clear trade-off.</p></article><article class="interview"><h3>R-203 <span class="muted">2026-H1 / Demo Finance</span></h3><p>Stable delivery. Clear updates. Strategy was adequate. Creative was appropriate. Design was consistent. Likely. -</p></article><article class="interview"><h3>R-204 <span class="muted">2026-H1 / Northwind Labs</span></h3><p>Strong partnership. Clear ownership. Strategy was grounded in research. Creative was strong. Design was consistent. Would recommend. -</p></article><article class="interview"><h3>R-205 <span class="muted">2026-H1 / Example Media</span></h3><p>Very good creative. Responsive team. Strategy was practical. Creative was distinctive. Design was excellent. Would recommend. -</p></article><article class="interview"><h3>R-206 <span class="muted">2026-H1 / Example Retail</span></h3><p>The work is fine but the transition was costly. New team needed a long handover. Strategy lost context during the team change. Creative lost momentum. Design stayed consistent. Not sure. Documentation of earlier decisions was incomplete.</p></article></div>
+</main>
+</body>
+</html>

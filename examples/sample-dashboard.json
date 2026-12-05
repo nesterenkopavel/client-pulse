@@ -1,0 +1,50 @@
+[
+  {
+    "wave": "2025-H1",
+    "respondents": 5,
+    "nps": 0,
+    "recommend_nps": 20,
+    "overall": 7.2,
+    "scales": {
+      "overall": 7.2,
+      "recommend": 7.6,
+      "management": 7.0,
+      "strategy": 6.8,
+      "creative": 7.8,
+      "design": 7.4
+    },
+    "at_risk": 2
+  },
+  {
+    "wave": "2025-H2",
+    "respondents": 5,
+    "nps": 20,
+    "recommend_nps": 20,
+    "overall": 8.0,
+    "scales": {
+      "overall": 8.0,
+      "recommend": 8.0,
+      "management": 7.4,
+      "strategy": 7.2,
+      "creative": 8.2,
+      "design": 7.8
+    },
+    "at_risk": 1
+  },
+  {
+    "wave": "2026-H1",
+    "respondents": 6,
+    "nps": -17,
+    "recommend_nps": 0,
+    "overall": 7.17,
+    "scales": {
+      "overall": 7.17,
+      "recommend": 7.0,
+      "management": 7.17,
+      "strategy": 6.5,
+      "creative": 7.67,
+      "design": 7.5
+    },
+    "at_risk": 2
+  }
+]
