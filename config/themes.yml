@@ -1,0 +1,28 @@
+# Theme registry. Patterns are case-insensitive regular expressions.
+# This is a screening instrument, not a sentiment classifier: counts tell you
+# where to read, and a human confirms the finding against the wider interview.
+themes:
+  - id: communication
+    label: Communication and responsiveness
+    pattern: "communication|responsive|response|updates?|slow to reply|feedback loop"
+  - id: timelines
+    label: Timelines and delivery
+    pattern: "timeline|deadline|late|delay|slipp|overdue|schedule"
+  - id: pricing
+    label: Pricing and scope clarity
+    pattern: "pricing|price|budget|quote|estimate|scope|additional cost|invoice"
+  - id: creative
+    label: Creative quality and relevance
+    pattern: "creative|concept|idea|story|original|campaign"
+  - id: craft
+    label: Craft and technical quality
+    pattern: "craft|typography|layout|print|production|technical|quality"
+  - id: continuity
+    label: Team continuity
+    pattern: "team change|new team|handover|turnover|different people|continuity"
+  - id: strategy
+    label: Strategic depth
+    pattern: "strategy|strategic|research|insight|positioning|audience"
+  - id: documentation
+    label: Documentation and process
+    pattern: "document|guideline|handover|process|brief|approval|asset"
